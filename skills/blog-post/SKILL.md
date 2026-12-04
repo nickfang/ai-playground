@@ -29,8 +29,11 @@ would tell themselves before starting. So ask for that angle, and use it.
 
 ## 2. Ask
 
-Ask one or two questions aimed at first-hand detail, for example:
+Ask a few short questions aimed at first-hand detail. Always include the
+first two:
 
+- What did you find interesting about this topic?
+- Does this apply to anything else you're working on?
 - What surprised you, or what did you get wrong at first?
 - What broke, and what fixed it?
 - What would you tell yourself before you started?
@@ -41,11 +44,23 @@ it; never refuse to draft.
 The answers pick the shape. A story (what was built, what broke, what was
 tried) makes a first-person walkthrough. Without one, write an explainer.
 
+Whatever the shape, the user's angle goes into the post:
+
+- What they found interesting belongs in the lead.
+- Where it applies to their other work gets its own `##` section, or a
+  paragraph near the end.
+
+A post is about what the user took from the topic, not only about the
+topic. Leave a part out if the user gave nothing for it; don't invent an
+angle.
+
 ## 3. Propose
 
 Show the plan in one short block and wait for the user to confirm or edit it:
 
 - **Shape**: explainer or walkthrough, with one line on why.
+- **Angle**: what the user found interesting, and where it applies to their
+  other work, in a line each, along with where each goes in the post.
 - **Title, description, tags**: per the format doc. The first tag is the
   topic. Reuse existing tags, and mark any tag that would be new.
 - **Related posts**: 0–2 existing posts without `draft: true` that a reader
